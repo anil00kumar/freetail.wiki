@@ -1,1 +1,1 @@
-Welcome to the [freetail](https://traffictail.com/) wiki! 
+Welcome to the freetail wiki!
